@@ -2,7 +2,7 @@ Welcome to the ui-bowerdeploy wiki!
 
 WIP. IH to update.
 
-Below is currently a dump of all the commands used to (in no particular order) split the dist folder into it's own branch, pull that branch into a newly created (or locally pre-existing) repo, delete the history, and of course register, de-register and update the bower repo.
+Below is currently a dump of all the commands I used to split the dist folder into it's own branch, pull that branch into a newly created (or locally pre-existing) repo, delete the history, and of course register, de-register and update the bower repo.
 
 
 ```
